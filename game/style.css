@@ -1,0 +1,31 @@
+/* style.css — page chrome around the RAIN-BET GARDEN canvas. The game
+   itself is drawn on the canvas; this only centres it on a warm backdrop. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #2b3a24;
+  min-height: 100vh;
+}
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 12px;
+  box-sizing: border-box;
+}
+#game {
+  width: min(1280px, 96vw);
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.55);
+  cursor: pointer;
+  background: #79c25f;
+}
+.help {
+  color: #ffe9a8;
+  font: 14px Trebuchet MS, Verdana, sans-serif;
+  margin: 10px 0 0;
+  text-align: center;
+}
